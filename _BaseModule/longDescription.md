@@ -1,5 +1,4 @@
-# French Signs WE-Module for Cities: Skylines II  
-
+# French Signs WE-Module
 Bonjour and Hello!  
 This is a **Write Everywhere module** that brings **French road and traffic signs** into your game.  
 
